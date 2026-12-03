@@ -1,2 +1,2 @@
-﻿Dec01.calc1 Dec01.inputStrings
-Dec01.calc2 Dec01.inputStrings
+﻿Dec03.calc2Ex ()
+Dec03.calc2 ()
